@@ -18,8 +18,6 @@
 
    2. Type `LSP Settings`, select "Preferences: LSP Settings"
 
-      ![settings](https://screenshot.click/11-47-oza2h-5ncru.png)
-
    3. In a terminal, figure out where `theme-check-language-server` is located.
     
    ```sh
