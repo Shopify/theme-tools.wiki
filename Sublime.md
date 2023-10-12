@@ -10,11 +10,7 @@
 
    2. Type `Install`, select "Package Control: Install Package"
 
-      ![install](https://screenshot.click/11-41-o5afa-66rmf.png)
-
    3. Type `LSP`, select "LSP"
-    
-      ![lsp](https://screenshot.click/11-44-k8eic-j4odf.png)
 
 2. Configure the LSP plugin 
 
