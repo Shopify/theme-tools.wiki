@@ -9,7 +9,7 @@ Below is an example configuration to be used with [`web-mode`](https://github.co
     '(web-mode . "\\.liquid\\'"))
 
   (lsp-register-client
-    (make-lsp-client :new-connection (lsp-stdio-connection "shopify theme language-server")
+    (make-lsp-client :new-connection (lsp-stdio-connection "shopify" "theme" "language-server")
                      :activation-fn (lsp-activate-on "\\.liquid\\'")
                      :server-id 'theme-check)))
 ```
