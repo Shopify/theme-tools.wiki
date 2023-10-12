@@ -6,7 +6,8 @@ In `coc-settings.json` opened by `:CocConfig` , add:
 {
   "languageserver": {
     "liquid": {
-      "command": "shopify theme language-server",
+      "command": "shopify",
+      "args": ["theme", "language-server"],
       "filetypes": [
         "liquid"
       ],
