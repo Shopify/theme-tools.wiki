@@ -18,20 +18,20 @@
 
    2. Type `LSP Settings`, select "Preferences: LSP Settings"
 
-   3. In a terminal, figure out where `theme-check-language-server` is located.
+   3. In a terminal, figure out where the shopify CLI is located.
     
    ```sh
    $ which shopify
    ```
 
-   3. Paste the following LSP client config into your LSP settings *and replace `$PATH_TO_THEME_CHECK_LIQUID_SERVER` by your the output of the previous command.*
+   3. Paste the following LSP client config into your LSP settings *and replace `$PATH_TO_SHOPIFY_CLI` by your the output of the previous command.*
 
    ```json
    {
      "clients": {
        "theme-check": {
          "command": [
-           "$PATH_TO_THEME_CHECK_LANGUAGE_SERVER",
+           "$PATH_TO_SHOPIFY_CLI",
            "theme",
            "language-server",
          ],
