@@ -39,3 +39,29 @@ call ale#linter#Define('liquid', {
 \   'command': '%e theme language-server',
 \})
 ```
+
+## [neovim/nvim-lspconfig](/neovim/nvim-lspconfig) Configuration
+_Content attributed to [@slavamak](https://github.com/slavamak)_
+
+Set up `shopify_theme_ls` with Neovim's built-in LSP using the following configuration:
+
+```lua
+require("lspconfig").shopify_theme_ls.setup {}
+```
+
+This setup requires the Shopify CLI, which can be installed via npm:
+
+```sh
+npm install -g @shopify/cli
+```
+
+Alternatively, to manage the installation of the Shopify CLI using Mason:
+
+```lua
+require("mason").setup {}
+require("mason-lspconfig").setup {
+    automatic_installation = true
+}
+
+require("lspconfig").shopify_theme_ls.setup {}
+```
