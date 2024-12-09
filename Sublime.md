@@ -1,6 +1,6 @@
 ## Installation 
 
-0. Install Package Control (should already be done)
+1. Install Package Control (should already be done)
 
 1. Install [`@shopify/cli`](https://shopify.dev/docs/themes/tools/cli/install)
 
