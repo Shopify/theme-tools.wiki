@@ -2,7 +2,7 @@
 
 0. Install Package Control (should already be done)
 
-1. Install [`@shopify/theme`](https://shopify.dev/docs/themes/tools/cli/install)
+1. Install [`@shopify/cli`](https://shopify.dev/docs/themes/tools/cli/install)
 
 1. Install the LSP package
 
@@ -29,20 +29,14 @@
    ```json
    {
      "clients": {
-       "theme-check": {
+       "liquid": {
          "command": [
            "$PATH_TO_SHOPIFY_CLI",
            "theme",
            "language-server",
          ],
          "enabled": true,
-         "languageId": "html",
-         "scopes": [
-           "text.html.basic"
-         ],
-         "syntaxes": [
-           "Packages/HTML/HTML.sublime-syntax"
-         ]
+         "selector": "text.plain",
        }
      }
    }
